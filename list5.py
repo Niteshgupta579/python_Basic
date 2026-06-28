@@ -1,0 +1,5 @@
+l1=list(["nitesh","ritesh","ravi","walk"])
+print(len(l1))
+print(max(l1))
+print(min(l1))
+# print(sum(l1))

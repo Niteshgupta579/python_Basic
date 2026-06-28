@@ -1,0 +1,5 @@
+Name=input("Enter your Name:")
+Age=int(input("Enter your Age:"))
+Gender=input("Enter your Gender:")
+Height=float(input("Enter your Height:"))
+print("Name :",Name,"\nAge :",Age,"\nGender :",Gender,"\nHeight :",Height)
